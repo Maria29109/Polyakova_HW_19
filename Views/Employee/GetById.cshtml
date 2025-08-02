@@ -1,0 +1,35 @@
+﻿@using Polyakova_HW_19.Data.Entities
+
+@model Employee
+
+<h1>Информация о сотруднике</h1>
+<hr />
+
+<p>
+    <b>Идентификатор сотрудника</b>: @Model.Id
+</p>
+
+<p>
+    <b>Имя сотрудника</b>: @Model.FirstName
+</p>
+
+<p>
+    <b>Фамилия сотрудника</b>: @Model.LastName
+</p>
+
+<p>
+    <b>Адрес электронной почты сотрудника</b>: @Model.Email
+</p>
+
+<p>
+    <b>Дата регистрации сотрудника</b>: @Model.CreatedAt
+</p>
+
+<hr />
+<a asp-controller="Employee" asp-action="DeleteEmployee" asp-route-id="@Model.Id">
+    Удалить сотрудника
+</a>
+
+<a asp-controller="Employee" asp-action="EditEmployee" asp-route-id="@Model.Id">
+    Изменить данные сотрудника
+</a>
